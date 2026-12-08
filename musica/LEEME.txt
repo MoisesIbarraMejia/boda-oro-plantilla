@@ -1,0 +1,2 @@
+Pon aquí tu canción (.mp3, .wav o .m4a). Si hay varias se usa la primera por orden alfabético.
+Si es más corta que el video, se repite. Entra con fundido y sale con fundido.

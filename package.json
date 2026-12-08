@@ -1,0 +1,25 @@
+{
+  "name": "boda-oro-plantilla",
+  "version": "1.0.0",
+  "description": "Plantilla de video para Bodas de Oro hecha con Node.js + ffmpeg",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "fotos-prueba": "node scripts/descargar-fotos.js",
+    "simular": "node scripts/construir.js --simular",
+    "preview": "node scripts/construir.js --preview",
+    "render": "node scripts/construir.js",
+    "real:simular": "node scripts/construir.js --real --simular",
+    "real:preview": "node scripts/construir.js --real --preview",
+    "real:render": "node scripts/construir.js --real",
+    "limpiar": "node scripts/limpiar.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "ffmpeg-static": "^5.2.0",
+    "image-size": "1.1.1"
+  }
+}

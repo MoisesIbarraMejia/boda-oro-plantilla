@@ -27,3 +27,12 @@ Copia tus fotos a `fotos/01_ANTES`, `fotos/02_BODA_CIVIL`, etc. y usa:
 - Si usas otro ffmpeg: define la variable FFMPEG_PATH con su ruta.
 
 Todo lo editable (nombres, textos, tiempos, colores, zoom, transición) está en `config.js`.
+
+## Novedades de la versión 2
+- Transiciones variadas (`transicionesFotos`) y fundido a negro entre capítulos (`transicionCapitulo`).
+- 4 movimientos de cámara que se alternan: acercar, alejar, paneo a la derecha y paneo a la izquierda.
+- Color de época por bloque (`estilo`: 'sepia', 'bn' o 'calido') y viñeta suave.
+- Frases emotivas entre fotos (`frases` dentro de cada bloque).
+- Leyendas sobre fotos específicas con `leyendas.json`.
+- Textos automáticos: `{anios}` y `{dias}` (según `fechaBoda` y `fechaCelebracion`).
+- Los títulos tienen un zoom lento y el video termina con un fundido a negro configurable (`fundidoFinal`).
